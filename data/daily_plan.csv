@@ -1,0 +1,8 @@
+plan_date,block_order,start_time,end_time,category,title,item_type,item_id,status,notes,rolled_from
+2026-07-13,1,18:15,19:00,LeetCode,Practice: Arrays & Hash Maps,dsa,1,Planned,,
+2026-07-13,2,19:00,19:45,AWS ML,Lesson 1: Introduction to machine learning,aws,1,Planned,,
+2026-07-13,3,19:45,20:00,Break,Screen break,none,,Planned,,
+2026-07-13,4,20:00,21:00,Dinner + Walking,Dinner and walking,none,,Planned,,
+2026-07-13,5,21:00,21:15,Career,Software engineering resume impact,career,1,Planned,,
+2026-07-13,6,21:15,21:45,DSA Theory,Theory: Arrays & Hash Maps,dsa,1,Planned,,
+2026-07-13,7,21:45,22:15,Full Stack,Collections internals,fullstack,1,Planned,Flexible: stop and resume when needed.,

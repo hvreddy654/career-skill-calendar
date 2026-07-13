@@ -1,0 +1,271 @@
+track,item_id,topic,resource_type,title,url,approx_minutes
+DSA,1,Arrays & Hash Maps,Video,Hash Maps for Coding Interviews — focused lesson,https://www.youtube.com/watch?v=RcZsTI5h0kg,15
+DSA,1,Arrays & Hash Maps,Article,HashMap Crash Course — NeetCode,https://neetcode.io/cheatsheets/hashmap-crash-course,
+DSA,1,Arrays & Hash Maps,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,2,Two Pointers,Video,Two Pointers Technique,https://www.youtube.com/watch?v=xZ4AfXHQ1VQ,15
+DSA,2,Two Pointers,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,2,Two Pointers,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,3,Sliding Window,Video,Sliding Window in 7 Minutes,https://www.youtube.com/watch?v=y2d0VHdvfdc,7
+DSA,3,Sliding Window,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,3,Sliding Window,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,4,Stack & Queue,Video,Introduction to Stack and Queue,https://www.youtube.com/watch?v=tqQ5fTamIN4,18
+DSA,4,Stack & Queue,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,4,Stack & Queue,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,5,Linked Lists,Video,Learn Linked Lists in 13 Minutes,https://www.youtube.com/watch?v=N6dOwBde7-M,13
+DSA,5,Linked Lists,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,5,Linked Lists,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,6,Binary Search,Video,Learn Binary Search in 10 Minutes,https://www.youtube.com/watch?v=xrMppTpoqdw,10
+DSA,6,Binary Search,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,6,Binary Search,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,7,Trees - DFS,Video,"Tree Traversal: Preorder, Inorder and Postorder",https://www.youtube.com/watch?v=b_NjndniOqY,6
+DSA,7,Trees - DFS,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,7,Trees - DFS,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,8,Trees - BFS,Video,Breadth-First Search Explained,https://www.youtube.com/watch?v=ABz6LRDCDDU,6
+DSA,8,Trees - BFS,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,8,Trees - BFS,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,9,Heap & Priority Queue,Video,Heaps Visually Explained,https://www.youtube.com/watch?v=XycnarZEBvQ,18
+DSA,9,Heap & Priority Queue,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,9,Heap & Priority Queue,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,10,Backtracking,Video,Backtracking Template and Patterns,https://www.youtube.com/watch?v=p9m2LHBW81M,22
+DSA,10,Backtracking,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,10,Backtracking,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,11,Graphs - Foundations,Video,Graph Traversals: BFS and DFS,https://www.youtube.com/watch?v=pcKY4hjDrxk,18
+DSA,11,Graphs - Foundations,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,11,Graphs - Foundations,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,12,Graphs - Advanced,Video,"Graph Interview Algorithms: BFS, DFS and Shortest Paths",https://www.youtube.com/watch?v=KGWJrkK-QVU,30
+DSA,12,Graphs - Advanced,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,12,Graphs - Advanced,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,13,Union Find,Video,Union Find in 5 Minutes,https://www.youtube.com/watch?v=ayW5B2W9hfo,5
+DSA,13,Union Find,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,13,Union Find,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,14,Dynamic Programming I,Video,What Is Dynamic Programming and How To Use It,https://www.youtube.com/watch?v=vYquumk4nWw,18
+DSA,14,Dynamic Programming I,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,14,Dynamic Programming I,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,15,Dynamic Programming II,Video,Introduction to 2D Dynamic Programming,https://www.youtube.com/watch?v=bxPH1neh2z4,20
+DSA,15,Dynamic Programming II,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,15,Dynamic Programming II,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,16,Greedy & Intervals,Video,Greedy Algorithms Introduction,https://www.youtube.com/watch?v=rOOyJNgyW_o,12
+DSA,16,Greedy & Intervals,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,16,Greedy & Intervals,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+DSA,17,Mixed Review,Video,How I Would Learn LeetCode If I Could Start Over,https://www.youtube.com/watch?v=aHZW7TuY_yo,18
+DSA,17,Mixed Review,Article,NeetCode Roadmap,https://neetcode.io/roadmap,
+DSA,17,Mixed Review,Practice,LeetCode Study Plans,https://leetcode.com/studyplan/,
+AWS ML,1,Introduction to machine learning,Video,AWS AI and Machine Learning Services Overview,https://www.youtube.com/watch?v=EhExK4JgXvE,15
+AWS ML,1,Introduction to machine learning,Documentation,What is Machine Learning? — AWS,https://aws.amazon.com/what-is/machine-learning/,
+AWS ML,1,Introduction to machine learning,Lab,Hands-on resource,https://skillbuilder.aws/,
+AWS ML,2,Supervised and unsupervised learning,Video,Supervised vs. Unsupervised Learning,https://www.youtube.com/watch?v=W01tIRP_Rqs,10
+AWS ML,2,Supervised and unsupervised learning,Documentation,Official AWS documentation,https://aws.amazon.com/what-is/machine-learning/,
+AWS ML,2,Supervised and unsupervised learning,Lab,Hands-on resource,https://skillbuilder.aws/,
+AWS ML,3,"Training, validation, and test datasets",Video,"Train, Validation and Test Sets",https://www.youtube.com/watch?v=dSCFk168vmo,10
+AWS ML,3,"Training, validation, and test datasets",Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/data-prep.html,
+AWS ML,3,"Training, validation, and test datasets",Lab,Hands-on resource,https://studiolab.sagemaker.aws/,
+AWS ML,4,Data quality and labeling,Video,Preparing and Labeling Data for Machine Learning,https://www.youtube.com/watch?v=P8ERBy91Y90,12
+AWS ML,4,Data quality and labeling,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/sms.html,
+AWS ML,4,Data quality and labeling,Lab,Hands-on resource,https://docs.aws.amazon.com/sagemaker/latest/dg/sms-getting-started.html,
+AWS ML,5,Feature engineering basics,Video,Introduction to Feature Engineering,https://www.youtube.com/watch?v=DkLQtGqQedo,15
+AWS ML,5,Feature engineering basics,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store.html,
+AWS ML,5,Feature engineering basics,Lab,Hands-on resource,https://studiolab.sagemaker.aws/,
+AWS ML,6,Missing values and outliers,Video,Handling Missing Data and Outliers,https://www.youtube.com/watch?v=4DmF9ihrGC4,20
+AWS ML,6,Missing values and outliers,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler.html,
+AWS ML,6,Missing values and outliers,Lab,Hands-on resource,https://docs.aws.amazon.com/sagemaker/latest/dg/data-wrangler-getting-started.html,
+AWS ML,7,Linear and logistic regression,Video,Linear Regression vs. Logistic Regression,https://www.youtube.com/watch?v=_KlhI26ldEI,15
+AWS ML,7,Linear and logistic regression,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/linear-learner.html,
+AWS ML,7,Linear and logistic regression,Lab,Hands-on resource,https://docs.aws.amazon.com/sagemaker/latest/dg/algos.html,
+AWS ML,8,Decision trees and random forests,Video,Decision Tree vs. Random Forest,https://www.youtube.com/watch?v=zpIEwzPK3-c,5
+AWS ML,8,Decision trees and random forests,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/randomcutforest.html,
+AWS ML,8,Decision trees and random forests,Lab,Hands-on resource,https://studiolab.sagemaker.aws/,
+AWS ML,9,Gradient boosting and XGBoost,Video,XGBoost Regression Clearly Explained,https://www.youtube.com/watch?v=OtD8wVaFm6E,20
+AWS ML,9,Gradient boosting and XGBoost,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/xgboost.html,
+AWS ML,9,Gradient boosting and XGBoost,Lab,Hands-on resource,https://github.com/aws/amazon-sagemaker-examples,
+AWS ML,10,Classification metrics,Video,"Classification Metrics: Accuracy, Precision, Recall and F1",https://www.youtube.com/watch?v=zRahhIDk7CY,15
+AWS ML,10,Classification metrics,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html,
+AWS ML,10,Classification metrics,Lab,Hands-on resource,https://studiolab.sagemaker.aws/,
+AWS ML,11,Regression metrics,Video,"Regression Metrics: MAE, MSE, RMSE and R²",https://www.youtube.com/watch?v=Ti7c-Hz7GSM,15
+AWS ML,11,Regression metrics,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/autopilot-metrics-validation.html,
+AWS ML,11,Regression metrics,Lab,Hands-on resource,https://studiolab.sagemaker.aws/,
+AWS ML,12,Bias and variance,Video,Bias and Variance Fundamentals,https://www.youtube.com/watch?v=EuBBz3bI-aA,15
+AWS ML,12,Bias and variance,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/train-debugger.html,
+AWS ML,12,Bias and variance,Lab,Hands-on resource,https://github.com/aws/amazon-sagemaker-examples,
+AWS ML,13,SageMaker overview,Video,AWS SageMaker in 10 Minutes,https://www.youtube.com/watch?v=pfjhNe1M2t4,10
+AWS ML,13,SageMaker overview,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html,
+AWS ML,13,SageMaker overview,Lab,Hands-on resource,https://docs.aws.amazon.com/sagemaker/latest/dg/gs.html,
+AWS ML,14,SageMaker Studio and notebooks,Video,Amazon SageMaker Notebooks,https://www.youtube.com/watch?v=R1qVqAZfPes,20
+AWS ML,14,SageMaker Studio and notebooks,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/studio.html,
+AWS ML,14,SageMaker Studio and notebooks,Lab,Hands-on resource,https://studiolab.sagemaker.aws/,
+AWS ML,15,Training jobs,Video,Train ML Models at Scale with SageMaker,https://www.youtube.com/watch?v=TIOt0f8xR3I,15
+AWS ML,15,Training jobs,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/how-it-works-training.html,
+AWS ML,15,Training jobs,Lab,Hands-on resource,https://github.com/aws/amazon-sagemaker-examples,
+AWS ML,16,Hyperparameter tuning,Video,SageMaker Automatic Model Tuning,https://www.youtube.com/watch?v=Wv-3990eq-U,25
+AWS ML,16,Hyperparameter tuning,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/automatic-model-tuning.html,
+AWS ML,16,Hyperparameter tuning,Lab,Hands-on resource,https://github.com/aws/amazon-sagemaker-examples,
+AWS ML,17,SageMaker Autopilot,Video,SageMaker Autopilot Demo,https://www.youtube.com/watch?v=qMEtqJPhqpA,20
+AWS ML,17,SageMaker Autopilot,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/autopilot-automate-model-development.html,
+AWS ML,17,SageMaker Autopilot,Lab,Hands-on resource,https://github.com/aws/amazon-sagemaker-examples,
+AWS ML,18,Real-time inference,Video,Deploy a Model to a SageMaker Endpoint,https://www.youtube.com/watch?v=xf46PdAjbY8,20
+AWS ML,18,Real-time inference,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/realtime-endpoints.html,
+AWS ML,18,Real-time inference,Lab,Hands-on resource,https://docs.aws.amazon.com/sagemaker/latest/dg/how-it-works-deployment.html,
+AWS ML,19,Batch and asynchronous inference,Video,Batch and Single Predictions in SageMaker,https://www.youtube.com/watch?v=WzCXIYdDQ9A,20
+AWS ML,19,Batch and asynchronous inference,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/deploy-model-options.html,
+AWS ML,19,Batch and asynchronous inference,Lab,Hands-on resource,https://docs.aws.amazon.com/sagemaker/latest/dg/batch-transform.html,
+AWS ML,20,Serverless inference,Video,SageMaker Serverless Inference,https://www.youtube.com/watch?v=esG_Q8egwMU,22
+AWS ML,20,Serverless inference,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html,
+AWS ML,20,Serverless inference,Lab,Hands-on resource,https://github.com/aws/amazon-sagemaker-examples,
+AWS ML,21,SageMaker Pipelines,Video,Managing ML Workflows in Production,https://www.youtube.com/watch?v=W1T0MhvZN64,15
+AWS ML,21,SageMaker Pipelines,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/pipelines.html,
+AWS ML,21,SageMaker Pipelines,Lab,Hands-on resource,https://github.com/aws/amazon-sagemaker-examples,
+AWS ML,22,Model Registry,Video,Track and Manage Model Versions with Model Registry,https://www.youtube.com/watch?v=KzwSVsZ4nlc,15
+AWS ML,22,Model Registry,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/model-registry.html,
+AWS ML,22,Model Registry,Lab,Hands-on resource,https://github.com/aws/amazon-sagemaker-examples,
+AWS ML,23,Model monitoring,Video,SageMaker Model Monitor Hands-on,https://www.youtube.com/watch?v=phbB3S8UFqo,30
+AWS ML,23,Model monitoring,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor.html,
+AWS ML,23,Model monitoring,Lab,Hands-on resource,https://github.com/aws/amazon-sagemaker-examples,
+AWS ML,24,Data and model drift,Video,Data Drift vs. Model Drift,https://www.youtube.com/watch?v=0P25tVRg99s,12
+AWS ML,24,Data and model drift,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/model-monitor-data-quality.html,
+AWS ML,24,Data and model drift,Lab,Hands-on resource,https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-model-monitor-bias-drift.html,
+AWS ML,25,Bias and explainability,Video,Responsible AI with SageMaker Clarify,https://www.youtube.com/watch?v=BR9cTl_SFyY,15
+AWS ML,25,Bias and explainability,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/clarify-fairness-and-explainability.html,
+AWS ML,25,Bias and explainability,Lab,Hands-on resource,https://github.com/aws/amazon-sagemaker-examples,
+AWS ML,26,IAM for ML workloads,Video,AWS IAM Overview in 7 Minutes,https://www.youtube.com/watch?v=y8cbKJAo3B4,7
+AWS ML,26,IAM for ML workloads,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/security.html,
+AWS ML,26,IAM for ML workloads,Lab,Hands-on resource,https://policysim.aws.amazon.com/,
+AWS ML,27,Encryption and network isolation,Video,"AWS KMS: Encryption, Keys and Secrets",https://www.youtube.com/watch?v=TS0UhSfzy_4,20
+AWS ML,27,Encryption and network isolation,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/security.html,
+AWS ML,27,Encryption and network isolation,Lab,Hands-on resource,https://catalog.workshops.aws/,
+AWS ML,28,S3 for ML datasets,Video,Amazon S3 in 15 Minutes,https://www.youtube.com/watch?v=ir3DFVmkV1Q,15
+AWS ML,28,S3 for ML datasets,Documentation,Official AWS documentation,https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html,
+AWS ML,28,S3 for ML datasets,Lab,Hands-on resource,https://catalog.workshops.aws/,
+AWS ML,29,Glue and Athena,Video,ETL with AWS Glue and Athena,https://www.youtube.com/watch?v=8jlAoB1GmNs,30
+AWS ML,29,Glue and Athena,Documentation,Official AWS documentation,https://docs.aws.amazon.com/glue/latest/dg/what-is-glue.html,
+AWS ML,29,Glue and Athena,Lab,Hands-on resource,https://docs.aws.amazon.com/athena/latest/ug/getting-started.html,
+AWS ML,30,Feature Store design,Video,SageMaker Feature Store Workflows,https://www.youtube.com/watch?v=M3n9C6fZCCE,20
+AWS ML,30,Feature Store design,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/feature-store.html,
+AWS ML,30,Feature Store design,Lab,Hands-on resource,https://github.com/aws/amazon-sagemaker-examples,
+AWS ML,31,Foundation models on AWS,Video,Amazon Bedrock in 10 Minutes,https://www.youtube.com/watch?v=5A6FWajwCts,10
+AWS ML,31,Foundation models on AWS,Documentation,Official AWS documentation,https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html,
+AWS ML,31,Foundation models on AWS,Lab,Hands-on resource,https://catalog.workshops.aws/,
+AWS ML,32,Prompt engineering basics,Video,Prompt Engineering in 7 Minutes,https://www.youtube.com/watch?v=-Hjw0_PMyfQ,7
+AWS ML,32,Prompt engineering basics,Documentation,Official AWS documentation,https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-engineering-guidelines.html,
+AWS ML,32,Prompt engineering basics,Lab,Hands-on resource,https://console.aws.amazon.com/bedrock/,
+AWS ML,33,Embeddings and vector search,Video,Vector Embeddings Explained,https://www.youtube.com/watch?v=UFW9wUotP1I,20
+AWS ML,33,Embeddings and vector search,Documentation,Official AWS documentation,https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html,
+AWS ML,33,Embeddings and vector search,Lab,Hands-on resource,https://docs.aws.amazon.com/opensearch-service/latest/developerguide/vector-search.html,
+AWS ML,34,Retrieval-augmented generation,Video,Build a RAG Chatbot with Amazon Bedrock,https://www.youtube.com/watch?v=hnyDDfo8e9Q,20
+AWS ML,34,Retrieval-augmented generation,Documentation,Official AWS documentation,https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html,
+AWS ML,34,Retrieval-augmented generation,Lab,Hands-on resource,https://catalog.workshops.aws/,
+AWS ML,35,Guardrails and responsible GenAI,Video,AWS Bedrock Guardrails in 6 Minutes,https://www.youtube.com/watch?v=fc73oI3sKJ8,6
+AWS ML,35,Guardrails and responsible GenAI,Documentation,Official AWS documentation,https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html,
+AWS ML,35,Guardrails and responsible GenAI,Lab,Hands-on resource,https://console.aws.amazon.com/bedrock/,
+AWS ML,36,CloudWatch for ML,Video,Create an AWS CloudWatch Dashboard,https://www.youtube.com/watch?v=5QK3FB1EsV0,15
+AWS ML,36,CloudWatch for ML,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/monitoring-overview.html,
+AWS ML,36,CloudWatch for ML,Lab,Hands-on resource,https://catalog.workshops.aws/,
+AWS ML,37,Cost optimization,Video,Reduce Your AWS Bill in 15 Minutes,https://www.youtube.com/watch?v=xhMGjy459Sc,15
+AWS ML,37,Cost optimization,Documentation,Official AWS documentation,https://aws.amazon.com/sagemaker/pricing/,
+AWS ML,37,Cost optimization,Lab,Hands-on resource,https://calculator.aws/,
+AWS ML,38,ML architecture patterns,Video,Machine Learning and MLOps Architectures,https://www.youtube.com/watch?v=X9IeKYYDzzQ,30
+AWS ML,38,ML architecture patterns,Documentation,Official AWS documentation,https://aws.amazon.com/architecture/machine-learning/,
+AWS ML,38,ML architecture patterns,Lab,Hands-on resource,https://www.wellarchitectedlabs.com/,
+AWS ML,39,Batch prediction pipeline,Video,Build a Batch Prediction Pipeline,https://www.youtube.com/watch?v=tVGFuUlH7Bw,35
+AWS ML,39,Batch prediction pipeline,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/batch-transform.html,
+AWS ML,39,Batch prediction pipeline,Lab,Hands-on resource,https://catalog.workshops.aws/,
+AWS ML,40,Real-time prediction pipeline,Video,Create a Real-Time ML Inference Pipeline,https://www.youtube.com/watch?v=U34yERDLP78,35
+AWS ML,40,Real-time prediction pipeline,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/realtime-endpoints.html,
+AWS ML,40,Real-time prediction pipeline,Lab,Hands-on resource,https://aws.amazon.com/architecture/,
+AWS ML,41,ML Engineer Associate domain review,Video,AWS ML Engineer Associate Exam Overview,https://www.youtube.com/watch?v=4sylHoD5tMM,25
+AWS ML,41,ML Engineer Associate domain review,Documentation,Official AWS documentation,https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/,
+AWS ML,41,ML Engineer Associate domain review,Lab,Hands-on resource,https://skillbuilder.aws/,
+AWS ML,42,Data preparation review,Video,MLA-C01 Data Preparation Review,https://www.youtube.com/watch?v=anB5c8eafOA,30
+AWS ML,42,Data preparation review,Documentation,Official AWS documentation,https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/,
+AWS ML,42,Data preparation review,Lab,Hands-on resource,https://skillbuilder.aws/,
+AWS ML,43,Model development review,Video,MLA-C01 Model Development Review,https://www.youtube.com/watch?v=anB5c8eafOA,30
+AWS ML,43,Model development review,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/whatis.html,
+AWS ML,43,Model development review,Lab,Hands-on resource,https://skillbuilder.aws/,
+AWS ML,44,Deployment and orchestration review,Video,MLA-C01 Last-Minute Exam Cram,https://www.youtube.com/watch?v=u_ZN6wz9-pM,30
+AWS ML,44,Deployment and orchestration review,Documentation,Official AWS documentation,https://docs.aws.amazon.com/sagemaker/latest/dg/how-it-works-deployment.html,
+AWS ML,44,Deployment and orchestration review,Lab,Hands-on resource,https://skillbuilder.aws/,
+AWS ML,45,Capstone and next-step plan,Video,Build and Deploy an MLOps Project,https://www.youtube.com/watch?v=hw17NDhjVHo,40
+AWS ML,45,Capstone and next-step plan,Documentation,Official AWS documentation,https://aws.amazon.com/machine-learning/resources/,
+AWS ML,45,Capstone and next-step plan,Lab,Hands-on resource,https://catalog.workshops.aws/,
+Full Stack,1,Collections internals,Video,Java Collections Tutorial,https://www.youtube.com/watch?v=rH0winlka8A,25
+Full Stack,1,Collections internals,Documentation,Java Collections Framework,https://docs.oracle.com/javase/8/docs/technotes/guides/collections/overview.html,
+Full Stack,2,Streams and functional programming,Video,"Java Streams: Filter, Map, Reduce and Collect",https://www.youtube.com/watch?v=t1-YZ6bF-g0,18
+Full Stack,2,Streams and functional programming,Documentation,Java Stream API,https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/package-summary.html,
+Full Stack,3,Concurrency and CompletableFuture,Video,CompletableFuture Explained,https://www.youtube.com/watch?v=XurYnmYDPlc,8
+Full Stack,3,Concurrency and CompletableFuture,Documentation,CompletableFuture,https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/CompletableFuture.html,
+Full Stack,4,JVM memory and garbage collection,Video,"JVM, Memory and Garbage Collection",https://www.youtube.com/watch?v=P3gFfPIN3sw,12
+Full Stack,4,JVM memory and garbage collection,Documentation,Java Virtual Machine Guide,https://docs.oracle.com/javase/specs/jvms/se21/html/,
+Full Stack,5,Dependency injection and application structure,Video,Spring Dependency Injection,https://www.youtube.com/watch?v=GB8k2-Egfv0,18
+Full Stack,5,Dependency injection and application structure,Documentation,Spring Framework Core,https://docs.spring.io/spring-framework/reference/core/beans.html,
+Full Stack,6,REST API design,Video,REST API Design Principles,https://www.youtube.com/watch?v=pJ83mmqcvoQ,22
+Full Stack,6,REST API design,Documentation,Building REST Services with Spring,https://spring.io/guides/tutorials/rest,
+Full Stack,7,Exception handling and validation,Video,Exception Handling with Spring Boot,https://www.youtube.com/watch?v=2o7LJLTIgdE,20
+Full Stack,7,Exception handling and validation,Documentation,Spring Validation,https://docs.spring.io/spring-framework/reference/core/validation/beanvalidation.html,
+Full Stack,8,Spring Security and JWT,Video,Spring Boot JWT Authentication,https://www.youtube.com/watch?v=q0Ze4ZD4FN0,60
+Full Stack,8,Spring Security and JWT,Documentation,Spring Security Reference,https://docs.spring.io/spring-security/reference/,
+Full Stack,9,OAuth2 and OpenID Connect,Video,OAuth 2.0 and OpenID Connect Illustrated,https://www.youtube.com/watch?v=t18YB3xDfXI,20
+Full Stack,9,OAuth2 and OpenID Connect,Documentation,Spring Security OAuth2,https://docs.spring.io/spring-security/reference/servlet/oauth2/index.html,
+Full Stack,10,Spring Data JPA and Hibernate,Video,Spring Data JPA from 0 to 100,https://www.youtube.com/watch?v=Zyqpo8gxSO0,60
+Full Stack,10,Spring Data JPA and Hibernate,Documentation,Spring Data JPA Reference,https://docs.spring.io/spring-data/jpa/reference/,
+Full Stack,11,Transactions and isolation,Video,Spring Transactions: Propagation and Isolation,https://www.youtube.com/watch?v=Vy-wtEhcejM,35
+Full Stack,11,Transactions and isolation,Documentation,Spring Transaction Management,https://docs.spring.io/spring-framework/reference/data-access/transaction.html,
+Full Stack,12,Indexes and execution plans,Video,How SQL Indexes Actually Work,https://www.youtube.com/watch?v=teMXE6hzva0,25
+Full Stack,12,Indexes and execution plans,Documentation,PostgreSQL EXPLAIN,https://www.postgresql.org/docs/current/using-explain.html,
+Full Stack,13,Window functions and CTEs,Video,SQL Window Functions Clearly Explained,https://www.youtube.com/watch?v=rIcB4zMYMas,22
+Full Stack,13,Window functions and CTEs,Documentation,PostgreSQL Window Functions,https://www.postgresql.org/docs/current/tutorial-window.html,
+Full Stack,14,"Locks, deadlocks, and isolation",Video,Database Isolation Levels and Concurrency Anomalies,https://www.youtube.com/watch?v=0ZFNCfu-ywI,22
+Full Stack,14,"Locks, deadlocks, and isolation",Documentation,PostgreSQL Transaction Isolation,https://www.postgresql.org/docs/current/transaction-iso.html,
+Full Stack,15,Caching patterns,Video,Redis Caching for API Performance,https://www.youtube.com/watch?v=-5RTyEim384,22
+Full Stack,15,Caching patterns,Documentation,Redis Documentation,https://redis.io/docs/latest/,
+Full Stack,16,Kafka fundamentals,Video,Kafka Explained in 10 Minutes,https://www.youtube.com/watch?v=qWwZRvjlDEw,10
+Full Stack,16,Kafka fundamentals,Documentation,Apache Kafka Documentation,https://kafka.apache.org/documentation/,
+Full Stack,17,Containerizing backend services,Video,Learn Docker in 20 Minutes,https://www.youtube.com/watch?v=wCTTHhehJbU,20
+Full Stack,17,Containerizing backend services,Documentation,Docker Documentation,https://docs.docker.com/,
+Full Stack,18,Kubernetes deployment basics,Video,"Kubernetes: Pods, Deployments and Services",https://www.youtube.com/watch?v=LwPG8_icN-E,16
+Full Stack,18,Kubernetes deployment basics,Documentation,Kubernetes Concepts,https://kubernetes.io/docs/concepts/,
+Full Stack,19,"Lambda, API Gateway, and EventBridge",Video,"API Gateway, Lambda and EventBridge Architecture",https://www.youtube.com/watch?v=mcpnhZThZ7s,25
+Full Stack,19,"Lambda, API Gateway, and EventBridge",Documentation,AWS Serverless Documentation,https://docs.aws.amazon.com/serverless/,
+Full Stack,20,Rate limiter,Video,Rate Limiting Strategies — System Design,https://www.youtube.com/watch?v=CVItTb_jdkE,25
+Full Stack,20,Rate limiter,Documentation,System Design Primer,https://github.com/donnemartin/system-design-primer,
+Full Stack,21,Notification service,Video,Design a Scalable Notification Service,https://www.youtube.com/watch?v=0sU3foF2BqE,32
+Full Stack,21,Notification service,Documentation,System Design Primer,https://github.com/donnemartin/system-design-primer,
+Full Stack,22,URL shortener,Video,System Design Interview: URL Shortener,https://www.youtube.com/watch?v=Wf0eeJHHZMM,32
+Full Stack,22,URL shortener,Documentation,System Design Primer,https://github.com/donnemartin/system-design-primer,
+Full Stack,23,Clean and hexagonal architecture,Video,Hexagonal Architecture Explained,https://www.youtube.com/watch?v=AAh7pQ9Il4c,10
+Full Stack,23,Clean and hexagonal architecture,Documentation,Spring Modulith Documentation,https://docs.spring.io/spring-modulith/reference/,
+Full Stack,24,Backend testing strategy,Video,Spring Boot Testcontainers Integration Testing,https://www.youtube.com/watch?v=erp-7MCK5BU,31
+Full Stack,24,Backend testing strategy,Documentation,Spring Boot Testing,https://docs.spring.io/spring-boot/reference/testing/,
+Full Stack,25,React performance,Video,Fixing a Slow React App,https://www.youtube.com/watch?v=AZ9i3eoyrnE,25
+Full Stack,25,React performance,Documentation,React Performance,https://react.dev/learn/render-and-commit,
+Full Stack,26,React 19 and modern patterns,Video,Every React 19 Change in 6 Minutes,https://www.youtube.com/watch?v=rwC7HY8_U_g,6
+Full Stack,26,React 19 and modern patterns,Documentation,React Documentation,https://react.dev/,
+Full Stack,27,App Router and Server Components,Video,Next.js App Router and Server Components,https://www.youtube.com/watch?v=VL7cCTfFRGs,40
+Full Stack,27,App Router and Server Components,Documentation,Next.js Documentation,https://nextjs.org/docs,
+Full Stack,28,Frontend testing and accessibility,Video,React Testing for Beginners,https://www.youtube.com/watch?v=8Xwq35cPwYg,32
+Full Stack,28,Frontend testing and accessibility,Documentation,Testing Library Documentation,https://testing-library.com/docs/react-testing-library/intro/,
+Full Stack,29,TanStack Query and server state,Video,TanStack React Query Crash Course,https://www.youtube.com/watch?v=e74rB-14-m8,35
+Full Stack,29,TanStack Query and server state,Documentation,TanStack Query Documentation,https://tanstack.com/query/latest/docs/framework/react/overview,
+Full Stack,30,Frontend architecture review,Video,Frontend Architecture Patterns,https://www.youtube.com/watch?v=9-r0RuX0pqk,23
+Full Stack,30,Frontend architecture review,Documentation,React Thinking in React,https://react.dev/learn/thinking-in-react,
+Career,1,Software engineering resume impact,Video,Software Engineering Resume Breakdown,https://www.youtube.com/watch?v=RJmKrb_QJA8,20
+Career,1,Software engineering resume impact,Guide,Official guide,https://careerservices.fas.harvard.edu/resources/create-a-resume-cv-or-cover-letter/,
+Career,2,STAR method fundamentals,Video,STAR Method Interview,https://www.youtube.com/watch?v=dRqN4BuhCHU,12
+Career,2,STAR method fundamentals,Guide,Official guide,https://www.amazon.jobs/content/en/how-we-hire/interviewing-at-amazon,
+Career,3,Tell me about yourself,Video,Software Engineer Interview Prep Strategy,https://www.youtube.com/watch?v=XhfYpmOaBsQ,18
+Career,3,Tell me about yourself,Guide,Official guide,https://www.indeed.com/career-advice/interviewing/interview-question-tell-me-about-yourself,
+Career,4,Explain a production incident,Video,STAR Method Interview,https://www.youtube.com/watch?v=dRqN4BuhCHU,12
+Career,4,Explain a production incident,Guide,Official guide,https://www.amazon.jobs/content/en/how-we-hire/interviewing-at-amazon,
+Career,5,Backend-focused resume review,Video,Winning Tech Resume,https://www.youtube.com/watch?v=5gLVxMKeSGM,25
+Career,5,Backend-focused resume review,Guide,Official guide,https://careerservices.fas.harvard.edu/resources/create-a-resume-cv-or-cover-letter/,
+Career,6,Technical disagreement,Video,STAR Method Interview,https://www.youtube.com/watch?v=UQrTMxouDUY,15
+Career,6,Technical disagreement,Guide,Official guide,https://www.amazon.jobs/content/en/how-we-hire/interviewing-at-amazon,
+Career,7,Practice requirements clarification,Video,How to Prepare for System Design Interviews,https://www.youtube.com/watch?v=Ru54dxzCyD0,25
+Career,7,Practice requirements clarification,Guide,Official guide,https://github.com/donnemartin/system-design-primer,
+Career,8,Recruiter introduction,Video,Software Engineer Job Search Process,https://www.youtube.com/watch?v=uC-FmLvw1u0,20
+Career,8,Recruiter introduction,Guide,Official guide,https://www.linkedin.com/help/linkedin/answer/a507663,
+Career,9,Ownership and leadership,Video,STAR Method Interview,https://www.youtube.com/watch?v=dRqN4BuhCHU,12
+Career,9,Ownership and leadership,Guide,Official guide,https://www.amazon.jobs/content/en/how-we-hire/interviewing-at-amazon,
+Career,10,System design mock,Video,System Design Mock Interview – Design Yelp,https://www.youtube.com/watch?v=yz1jtze4qr8,45
+Career,10,System design mock,Guide,Official guide,https://github.com/donnemartin/system-design-primer,
+Career,11,Offer negotiation,Video,Tech Salary Negotiation,https://www.youtube.com/watch?v=5pNZw92CCAo,25
+Career,11,Offer negotiation,Guide,Official guide,https://www.levels.fyi/,
+Career,12,Project README,Video,Software Engineer Job Search Process,https://www.youtube.com/watch?v=uC-FmLvw1u0,25
+Career,12,Project README,Guide,Official guide,https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes,

@@ -1,0 +1,9 @@
+project_order,title,goal,skills,video_url,docs_url,status,progress_percent,notes
+1,Spring Boot CRUD API,Create a clean REST API with validation and PostgreSQL.,"Spring Boot, REST, PostgreSQL",https://www.youtube.com/watch?v=31KTdfRH6nY,https://spring.io/guides/tutorials/rest,Planned,0,
+2,JWT Authentication,"Add Spring Security, JWT access tokens, roles, and protected endpoints.","Spring Security, JWT",https://www.youtube.com/watch?v=BVdQ3iuovg0,https://docs.spring.io/spring-security/reference/,Planned,0,
+3,Query Optimization Lab,"Create slow queries, inspect plans, and add effective indexes.","PostgreSQL, EXPLAIN, indexes",https://www.youtube.com/watch?v=-qNSXK7s7_w,https://www.postgresql.org/docs/current/using-explain.html,Planned,0,
+4,Redis Cache,"Add cache-aside behavior, TTLs, and invalidation.","Redis, Spring Boot",https://www.youtube.com/watch?v=Y9TT_p7rZXs,https://redis.io/docs/latest/,Planned,0,
+5,Kafka Messaging,Publish and consume domain events with retry handling.,"Kafka, event-driven design",https://www.youtube.com/watch?v=CU44hKLMg7k,https://kafka.apache.org/documentation/,Planned,0,
+6,Docker and Kubernetes,Containerize and deploy the API with health probes.,"Docker, Kubernetes",https://www.youtube.com/watch?v=3c-iBn73dDE,https://kubernetes.io/docs/concepts/,Planned,0,
+7,AWS Serverless Workflow,"Build Lambda, API Gateway, and EventBridge integration.","AWS Lambda, API Gateway, EventBridge",https://www.youtube.com/watch?v=5rG-YgTHMC8,https://docs.aws.amazon.com/serverless/,Planned,0,
+8,React Admin Dashboard,Create a small React dashboard consuming your backend API.,"React, TypeScript, API integration",https://www.youtube.com/watch?v=5PdEmeopJVQ,https://react.dev/,Planned,0,
